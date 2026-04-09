@@ -1,0 +1,1 @@
+The "gym membership" coding question in the TCS NQT (March 20, 2026, slot) requires calculating costs based on specific monthly plans (e.g., 1m, 3m, 6m, 9m, 12m). It tests input handling and logic, often asking to output "Error" for invalid months. Common plans include 1-2000, 3-5000, 6-9000, 9-12000, 12-15000. 
